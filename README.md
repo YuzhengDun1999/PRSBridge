@@ -39,6 +39,7 @@ python PRSBridge.py --chr --alpha --percent --ref --sumdat --h2 --h2_se --method
     rs5746647    T    G    0.00167   0.0039  859128
     ...
 ```
+where SNP is the rsID, A1 is the effect allele, A2 is the alternative allele, BETA is the effect size of the A1 allele, SE is the standard error of the effect, and N is the sample size.
  - h2 (required): Heritability of the total chromosome. It can be estimated from other software such as LD score regression. If you do not have any guess, please take 0 as input.
  - h2_se (required): Standard error of estimated heritability of the total chromosome. It can be estimated from other software such as LD score regression. If you do not have any guess, please take 0 as input.
  - method (required): Method to sample from multi-variate normal distribution. For now, it support 'cg' and 'cholesky'. 'cg' uses prior-preconditioned conjugate gradient method. 'cholesky' uses traditional cholesky decomposition. 'cg' is faster than 'cholesky'.
